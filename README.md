@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://i.ibb.co.com/rR50pFwD/WA-1795964941037.jpg" width="400" alt="CiKiZz Banner" />
+  <img src="https://i.ibb.co.com/KxKSnvZx/WA-1795966966173.jpg" width="400" alt="CiKiZz Banner" />
   <br><br>
 
   <h1>cikizz-baileys</h1>
